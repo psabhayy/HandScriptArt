@@ -2,7 +2,6 @@
 
 **Transform digital text into handwritten-style art using advanced computer vision and AI**
 
-![Demo](https://img.shields.io/badge/Demo-Watch%20Video-red?style=for-the-badge&logo=youtube)
 [![Docker](https://img.shields.io/badge/Docker-Supported-blue?style=for-the-badge&logo=docker)](https://www.docker.com/)
 [![Python](https://img.shields.io/badge/Python-3.10+-green?style=for-the-badge&logo=python)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-Web%20App-lightgrey?style=for-the-badge&logo=flask)](https://flask.palletsprojects.com/)
@@ -255,12 +254,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Contact
 
 - **GitHub**: [@psabhayy](https://github.com/psabhayy)
-- **Demo Video**: [YouTube](https://www.youtube.com/watch?v=IYbd8CiTPlw)
 - **Issues**: [GitHub Issues](https://github.com/psabhayy/HandScriptArt/issues)
 
 ---
 
-⭐ **Star this repository if you found it useful!**
-
-[![GitHub stars](https://img.shields.io/github/stars/psabhayy/HandScriptArt?style=social)](https://github.com/psabhayy/HandScriptArt/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/psabhayy/HandScriptArt?style=social)](https://github.com/psabhayy/HandScriptArt/network/members)
